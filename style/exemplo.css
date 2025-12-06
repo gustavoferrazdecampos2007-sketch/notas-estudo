@@ -1,0 +1,72 @@
+body {
+background-color: #EEE;
+font-family: sans-serif;
+margin: 0;
+}
+
+header {
+    background-color: #312d2b;
+    color: #FFF;
+    text-align: center;
+    padding: 20px;
+}
+header a {
+    text-decoration: none;
+    color: #FFF;
+    background-color: #66402e;
+    padding: 5px 20px;
+    border-radius: 4px;
+}
+header a:hover {
+background-color: #5f3928;
+
+}
+h1{
+    /*top right bottom left*/
+    margin: 0 0 10px 0;
+    /*margin-bottom: 10px*/
+}
+
+
+main{
+    padding: 16px;
+}
+
+section{
+        padding: 16px;
+        border-radius: 8px;
+        margin: 10px 0;
+        border-radius: 4px;
+}
+    
+section h2 {
+border-bottom: 2px solid #af6b4c;
+}
+
+input, textarea, select{
+        width: 99%;
+        padding: 8px;
+        border: 1px solid #CCC;
+        border-radius: 4px
+}
+
+form button{
+    background-color: #5f3928;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+form button:hover{
+    background-color: #66402e;
+} 
+/* Para referenciar ID é com #  */
+#exemploid{
+    background-color: #EEE;
+}
+
+/*Para referenciar classe é com . */
+.exemploclass{
+background-color: #EEE;
+
+}

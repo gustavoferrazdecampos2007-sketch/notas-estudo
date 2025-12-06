@@ -1,0 +1,24 @@
+body{
+    margin: 0;
+    background: linear-gradient(135deg, #4629ad, #a69ad3);
+    
+}
+
+main{
+    margin: 0 auto;
+    margin-top: 8vw;
+    margin-bottom: 2vw;
+    padding: 120px 20px;
+    width: 380px;
+    background-color: #FFF;
+    border-radius: 20px;
+    text-align: left;
+}
+
+header {
+    background-color: #312d2b;
+    color: #FFF;
+    text-align: center;
+    padding: 20px;
+}
+

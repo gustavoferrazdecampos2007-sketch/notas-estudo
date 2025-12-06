@@ -1,0 +1,22 @@
+<html>
+    <body>
+        <h1>Lista de números</h1>
+        <ul id="lista"></ul>
+    </body>
+
+    <script>
+        let maximo = Number(prompt("Até que número você quer?"));
+        let tag = document.getElementById("lista");
+        for (let x = 1; x <= maximo; x++) {
+            if ((x%2) == 0) {
+                tag.innerHTML += "<li>Numero " + x + "</li>";
+            }
+            tag.innerHTML += "<li>Número " + x + "</li>";
+                
+
+        }
+
+    
+   
+    </script>
+</html>
